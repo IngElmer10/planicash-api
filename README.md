@@ -46,8 +46,8 @@ Backend API para la aplicación de gestión financiera personal **PlaniCash**. C
 
 1. Clonar el repositorio
 ```bash
-git clone https://github.com/IngElmer10/PlaniCash-Backend.git
-cd Sw2-Grupal-Backend-main
+git clone https://github.com/IngElmer10/planicash-api.git
+cd planicash-api
 ```
 
 2. Instalar dependencias
